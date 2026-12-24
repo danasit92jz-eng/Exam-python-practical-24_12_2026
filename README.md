@@ -140,19 +140,22 @@ The application provides:
 The Smart Expense Tracker Application provides a simple way to manage and analyze daily expenses.
 Through this project, we learn how to combine Python programming, Object-Oriented Programming, NumPy, Pandas, and data visualization libraries to develop a practical data analysis application.
 ---
+
 **Project Name:** Smart Expense Tracker Application
 **Main Python File:** `expense_tracker.py`
 **Dataset File:** `expenses.csv`
-****Language:** Python
+**Language:** Python
 **Authour:** Dipali Savaliya
+
 # Output:
 <img width="1662" height="827" alt="image" src="https://github.com/user-attachments/assets/6b510456-b786-453d-8455-c8ca26ab40a8" />
 <img width="572" height="455" alt="image" src="https://github.com/user-attachments/assets/a3d107c8-eb12-4b0a-b028-fdfb1b47328b" />
 <img width="1457" height="930" alt="image" src="https://github.com/user-attachments/assets/7bde7239-799f-4f44-a9cd-5cd5a04e0da6" />
 <img width="1107" height="192" alt="image" src="https://github.com/user-attachments/assets/8796d95e-e73d-4fe2-b04a-c40ab184e532" />
-<img width="800" height="500" alt="Figure_1" src="https://github.com/user-attachments/assets/3da849a5-9ad3-47d3-b2a5-fc45ccfd1b75" />
-<img width="640" height="480" alt="Figure_2" src="https://github.com/user-attachments/assets/da9628ac-ddcb-41f2-ae7e-5844b1a10331" />
-<img width="700" height="700" alt="Figure_3" src="https://github.com/user-attachments/assets/0c646232-982d-4226-8bd7-a6fe46c144bd" />
-<img width="800" height="500" alt="Figure_4" src="https://github.com/user-attachments/assets/82fe320b-3386-41b4-be0a-30f4bc06b0db" />
+<img width="986" height="707" alt="image" src="https://github.com/user-attachments/assets/78866d22-25cf-4f95-9b0a-03f6f149c498" />
+<img width="790" height="602" alt="image" src="https://github.com/user-attachments/assets/0caa3a61-1285-4801-960b-3582d1e3e5be" />
+<img width="842" height="857" alt="image" src="https://github.com/user-attachments/assets/5e92f124-5fea-49f4-95ef-474ecce766e9" />
+<img width="987" height="601" alt="image" src="https://github.com/user-attachments/assets/ab5271d1-3725-4823-b26b-a52b3897d9cb" />
+
 
 
